@@ -54,7 +54,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
             <SidebarMenuButton asChild className="data-[slot=sidebar-menu-button]:p-1.5!">
               <Link prefetch={false} href="/dashboard/default">
                 <Command className="size-5!" />
-                <span className="font-semibold text-base">Acme Inc.</span>
+                <span className="text-base font-semibold">Acme Inc.</span>
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
