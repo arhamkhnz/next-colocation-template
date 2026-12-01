@@ -62,7 +62,6 @@ Traditional patterns like Atomic Design or feature folders can become difficult 
 
 📁 This example uses the `src/` directory. If you don’t use `src/`, folders like `app/`, `lib/`, `hooks/`, and `middleware.ts` (or `middleware.js`) will exist directly at the project root.
 
-
 ```txt
 src/
 └── app/
